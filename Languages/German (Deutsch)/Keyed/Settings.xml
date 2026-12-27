@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_Name>Vanilla Helixien Gas Expanded</VHGE_Name>
+
+    <VHGE_InfiniteDepositSettings>&lt;b&gt;Unerschöpfliche Vorkommen&lt;/b&gt;</VHGE_InfiniteDepositSettings>
+    <VHGE_ScanningSettings>&lt;b&gt;Unterirdisches Helixiengas&lt;/b&gt;</VHGE_ScanningSettings>
+    <VHGE_GeysersSettings>&lt;b&gt;Gasgeysire&lt;/b&gt;</VHGE_GeysersSettings>
+    <VHGE_EnableDeposits>Unerschöpfliche Gasvorkommen erzeugen:</VHGE_EnableDeposits>
+    <VHGE_DepositsAmount>Anzahl der Vorkommen:</VHGE_DepositsAmount>
+    <VHGE_DepositsCellCount>Zellen pro Vorkommen:</VHGE_DepositsCellCount>
+    <VHGE_HelixienDeepCommonality>Häufigkeit unterirdischer Helixiengasvorkommen (0 zum Deaktivieren):</VHGE_HelixienDeepCommonality>
+    <VHGE_HelixienDeepCount>Unterirdisches Helixiengas pro Zelle:</VHGE_HelixienDeepCount>
+    <VHGE_EnableGeysers>Gasgeysire erzeugen:</VHGE_EnableGeysers>
+    <VHGE_GeysersCount>Anzahl der Gasgeysire:</VHGE_GeysersCount>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_HelixienPipe.label>Gasrohr</VHGE_HelixienPipe.label>
+    <VHGE_HelixienPipe.description>Ein Rohr, das Helixiengas befördert.</VHGE_HelixienPipe.description>
+    <VHGE_SubterraneanHelixienPipe.label>verstecktes Gasrohr</VHGE_SubterraneanHelixienPipe.label>
+    <VHGE_SubterraneanHelixienPipe.description>Ein Rohr, das Helixiengas befördert. Es ist nicht sichtbar und vor Gasexplosionen geschützt, aber viel teurer als ein normales Gasrohr.</VHGE_SubterraneanHelixienPipe.description>
+</LanguageData>

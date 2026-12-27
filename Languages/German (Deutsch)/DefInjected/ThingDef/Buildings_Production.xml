@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_GasPoweredCrematorium.label>Gaskrematorium</VHGE_GasPoweredCrematorium.label>
+    <VHGE_GasPoweredCrematorium.description>Ein riesiges steinernes Krematorium, das Leichen unter Nutzung extrem hoher Hitze einäschert. Wird mit Helixiengas betrieben.</VHGE_GasPoweredCrematorium.description>
+    <VHGE_GasPoweredSmelter.label>Gasschmelzofen</VHGE_GasPoweredSmelter.label>
+    <VHGE_GasPoweredSmelter.description>Extrahiert verwertbares Metall aus Stahlschrott und anderen metallischen Sachen. Wird mit Helixiengas betrieben.</VHGE_GasPoweredSmelter.description>
+    <VHGE_GasPoweredStove.label>Gasherd</VHGE_GasPoweredStove.label>
+    <VHGE_GasPoweredStove.description>Ein gasbetriebener Herd mit einer Arbeitsplatte für die Zubereitung von Mahlzeiten.</VHGE_GasPoweredStove.description>
+    <VHGE_GasPoweredSmithy.label>Gasschmiede</VHGE_GasPoweredSmithy.label>
+    <VHGE_GasPoweredSmithy.description>Eine gasbetriebene Schmiede zur Herstellung von Werkzeugen und nicht-mechanischen Waffen.</VHGE_GasPoweredSmithy.description>
+    <VHGE_GasPoweredRefinery.label>gasbetriebene Raffinerie</VHGE_GasPoweredRefinery.label>
+    <VHGE_GasPoweredRefinery.description>Raffiniert biologisches Material wie Holz und Pflanzen zu Sprit. Muss an das Helixiengasnetz angeschlossen werden.</VHGE_GasPoweredRefinery.description>
+</LanguageData>

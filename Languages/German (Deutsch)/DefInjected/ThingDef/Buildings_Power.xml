@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_HelixienGenerator.label>Gasgenerator</VHGE_HelixienGenerator.label>
+    <VHGE_HelixienGenerator.description>Produziert Strom durch Verbrennung von Helixiengas. Muss an ein Gasrohrnetz angeschlossen werden.</VHGE_HelixienGenerator.description>
+</LanguageData>

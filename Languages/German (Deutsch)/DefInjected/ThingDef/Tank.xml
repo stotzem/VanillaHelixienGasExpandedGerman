@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_GasTank.label>Gastank</VHGE_GasTank.label>
+    <VHGE_GasTank.description>Ein großer Stahltank zum Speichern von Gas. Explodiert, wenn er beschädigt wird.</VHGE_GasTank.description>
+</LanguageData>

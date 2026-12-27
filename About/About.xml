@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+    <packageId>keitetsu.VanillaHelixienGasExpanded.german</packageId>
+    <name>Vanilla Helixien Gas Expanded German / Deutsch (1.7)</name>
+    <author>keitetsu (stotzem)</author>
+    <modVersion>1.7.0</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.HelixienGas</packageId>
+            <displayName>Vanilla Helixien Gas Expanded</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2877699803</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.HelixienGas</li>
+    </loadAfter>
+    <description>German translation for Vanilla Helixien Gas Expanded by Oskar Potocki.
+
+Deutsche Übersetzung für Vanilla Helixien Gas Expanded von Oskar Potocki.</description>
+</ModMetaData>

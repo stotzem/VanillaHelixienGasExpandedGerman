@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_GasCooler.label>Gaskühlung</VHGE_GasCooler.label>
+    <VHGE_GasCooler.description>Eine Maschine, die gekühlte Luft an ihre Umgebung abgibt. Kann verwendet werden, um einen begehbaren Gefrierschrank zu realisieren. Lässt sich nicht einstellen und senkt die Temperatur automatisch auf knapp unter null.</VHGE_GasCooler.description>
+    <VHGE_GasHeater.label>Gasheizung</VHGE_GasHeater.label>
+    <VHGE_GasHeater.description>Ein Gerät, das Helixiengas in Wärme umwandelt. Schaltet sich automatisch ein oder aus, um die Zieltemperatur zu halten.</VHGE_GasHeater.description>
+</LanguageData>

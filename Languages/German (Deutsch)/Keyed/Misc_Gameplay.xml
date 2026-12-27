@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_CommandToggleGas_Label>Gaszufuhr ein/aus</VHGE_CommandToggleGas_Label>
+    <VHGE_CommandToggleGas_Desc>Ordne an, dass die Gaszufuhr umgeschaltet werden soll. Ein Kolonist wird so bald wie möglich kommen und den Schalter umlegen.</VHGE_CommandToggleGas_Desc>
+    <VHGE_InfiniteDeposit>Ein kleines, unerschöpfliches Helixiengasvorkommen wurde gefunden!</VHGE_InfiniteDeposit>
+    <VHGE_InfiniteDepositLabel>Helixiengasvorkommen</VHGE_InfiniteDepositLabel>
+    <VHGE_GasOverlayTooltip>Unerschöpfliche Gasvorkommen anzeigen\n\nWenn aktiviert, werden unerschöpfliche Helixiengasvorkommen farblich hervorgehoben.</VHGE_GasOverlayTooltip>
+    <VHGE_NeedDeepOrGeyser>Muss auf einem unterirdischen Helixiengasvorkommen oder einem Gasgeysir platziert werden.</VHGE_NeedDeepOrGeyser>
+    <VHGE_FillGeyser>Geysir zuschütten</VHGE_FillGeyser>
+    <VHGE_FillGeyserDesc>Entfernt den Geysir von der Karte. Kann nicht rückgängig gemacht werden.</VHGE_FillGeyserDesc>
+</LanguageData>

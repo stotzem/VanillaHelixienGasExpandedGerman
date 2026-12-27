@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_GasSunLamp.label>Gassonnenlampe</VHGE_GasSunLamp.label>
+    <VHGE_GasSunLamp.description>Eine industrielle Lampe, die einen Bereich so stark beleuchtet, dass Pflanzen wachsen können. Verbraucht eine mittlere Menge Helixiengas. Schaltet sich nachts automatisch aus.</VHGE_GasSunLamp.description>
+    <VHGE_GasSunLamp.comps.CompSchedule.offMessage>Aus während Ruhephase der Pflanzen</VHGE_GasSunLamp.comps.CompSchedule.offMessage>
+    <VHGE_GasLamp.label>Gasstehlampe</VHGE_GasLamp.label>
+    <VHGE_GasLamp.description>Eine gasbetriebene Stehlampe, die einen Bereich beleuchtet. Menschen brauchen Licht, um mit maximaler Geschwindigkeit gehen oder arbeiten zu können. Muss an das Helixiengasnetz angeschlossen werden. Kann problemlos im Freien aufgestellt werden.</VHGE_GasLamp.description>
+    <VHGE_GasWallLamp.label>Gaswandlampe</VHGE_GasWallLamp.label>
+    <VHGE_GasWallLamp.description>Eine gasbetriebene Wandlampe, die einen Bereich beleuchtet. Menschen brauchen Licht, um mit maximaler Geschwindigkeit gehen oder arbeiten zu können. Muss an das Helixiengasnetz angeschlossen werden. Kann problemlos im Freien aufgestellt werden.</VHGE_GasWallLamp.description>
+    <VHGE_GasFloodlight.label>Gasflutlicht</VHGE_GasFloodlight.label>
+    <VHGE_GasFloodlight.description>Ein hohes, gasbetriebenes Flutlicht, das einen riesigen Bereich beleuchtet. Menschen brauchen Licht, um mit maximaler Geschwindigkeit gehen oder arbeiten zu können. Leuchtet nicht hell genug, um Pflanzen wachsen zu lassen. Muss an das Helixiengasnetz angeschlossen werden. Kann problemlos im Freien aufgestellt werden.</VHGE_GasFloodlight.description>
+</LanguageData>

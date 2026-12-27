@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <VHGE_GasOperatedPodLauncher.label>Gasstartrampe</VHGE_GasOperatedPodLauncher.label>
+    <VHGE_GasOperatedPodLauncher.description>Eine Vorrichtung zum Betanken und Starten einer Transportkapsel. Platziere mehrere Startrampen direkt nebeneinander, um eine Gruppe von Kapseln zu starten. Muss an das Helixiengasnetz angeschlossen werden.</VHGE_GasOperatedPodLauncher.description>
+</LanguageData>
